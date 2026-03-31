@@ -1,0 +1,32 @@
+[
+  {
+    "id":   1,
+    "name": "Aftab Sayyad",
+    "job":  "QA Automation Engineer",
+    "email": "aftab@qatest.com"
+  },
+  {
+    "id":   2,
+    "name": "Priya Sharma",
+    "job":  "Senior QA Analyst",
+    "email": "priya@qatest.com"
+  },
+  {
+    "id":   3,
+    "name": "Rahul Mehta",
+    "job":  "API Testing Specialist",
+    "email": "rahul@qatest.com"
+  },
+  {
+    "id":   4,
+    "name": "Sneha Kulkarni",
+    "job":  "Test Lead",
+    "email": "sneha@qatest.com"
+  },
+  {
+    "id":   5,
+    "name": "Arjun Nair",
+    "job":  "SDET",
+    "email": "arjun@qatest.com"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  { "id": 1, "expectedEmail": "george.bluth@reqres.in"    },
+  { "id": 2, "expectedEmail": "janet.weaver@reqres.in"    },
+  { "id": 3, "expectedEmail": "emma.wong@reqres.in"       },
+  { "id": 4, "expectedEmail": "eve.holt@reqres.in"        },
+  { "id": 5, "expectedEmail": "charles.morris@reqres.in"  },
+  { "id": 6, "expectedEmail": "tracey.ramos@reqres.in"    }
+]
